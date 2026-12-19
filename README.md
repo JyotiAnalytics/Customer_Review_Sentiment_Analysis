@@ -1,75 +1,219 @@
-# Customer Review Sentiment Analysis
+<h1 align="center">
+  &#x1F680; Customer Review Sentiment Analysis
+</h1>
 
-An end-to-end NLP and Machine Learning project that analyzes customer reviews and classifies their sentiment as **Positive**, **Neutral** or **Negative**, with an interactive **Streamlit** app for live predictions.
+<h3 align="center">
+  End-to-End NLP & Machine Learning Project
+</h3>
+
+<p align="center">
+  Transforming Customer Reviews into Actionable Business Insights using Python, NLP and Machine Learning.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/NLP-Text%20Processing-orange" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-green" />
+  <img src="https://img.shields.io/badge/Deployment-Streamlit-red?logo=streamlit" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow" />
+</p>
 
 ---
 
-## Project Overview
+## &#x1F4CC; Project Overview
 
-The project covers the full data science workflow: loading and cleaning review data, exploratory analysis, text preprocessing, feature extraction (BoW and TF-IDF), training and comparing several classifiers, cross-validation, hyperparameter tuning, error analysis, topic modeling, and deployment of the best model as a web app.
+Customer Review Sentiment Analysis is an end-to-end Natural Language Processing (NLP) and Machine Learning project designed to analyze customer feedback and classify reviews into three sentiment categories:
 
-## Objectives
+- &#x1F60A; **Positive**
+- &#x1F610; **Neutral**
+- &#x1F61E; **Negative**
 
-- Analyze customer reviews and understand their structure.
-- Clean and preprocess raw text for modeling.
-- Extract features with Bag of Words and TF-IDF.
-- Train and compare multiple classification models.
-- Tune the best models and select the top performer.
-- Analyze errors and discover topics in reviews.
-- Deploy an interactive sentiment analysis app.
+This project transforms unstructured customer reviews into meaningful insights using NLP techniques, feature engineering, Machine Learning algorithms, and an interactive Streamlit application.
 
-## Dataset
+It covers the complete Data Science workflow, from raw data collection and preprocessing to model evaluation and deployment.
 
-Customer reviews are stored in `data/raw/Reviews.csv` (Amazon Fine Food Reviews from Kaggle). The raw dataset is large and is **not included in this repository**. Download it from Kaggle and place `Reviews.csv` in `data/raw/` before running the pipeline.
+---
 
-## Technologies Used
+## &#x1F3AF; Project Objectives
 
-| Area | Tools |
-|------|-------|
-| Language | Python |
-| Data handling | NumPy, Pandas, SciPy |
-| NLP | NLTK, Scikit-learn (TF-IDF, CountVectorizer, LDA) |
-| Machine Learning | Scikit-learn |
-| Visualization | Matplotlib, Seaborn |
-| Model saving | Joblib |
-| Deployment | Streamlit |
+- &#x1F4CA; Analyze customer reviews and understand customer opinions.
+- &#x1F9F9; Clean and preprocess unstructured text data.
+- &#x1F524; Apply NLP techniques for text processing.
+- &#x2699;&#xFE0F; Extract features using Bag of Words and TF-IDF.
+- &#x1F916; Train and compare multiple Machine Learning algorithms.
+- &#x1F4C8; Evaluate models using performance metrics.
+- &#x1F50D; Perform cross-validation and hyperparameter tuning.
+- &#x1F3C6; Select the best-performing sentiment classification model.
+- &#x1F9E0; Discover hidden customer review patterns using Topic Modeling.
+- &#x1F310; Deploy an interactive sentiment prediction application.
 
-## NLP Techniques
+---
 
-- Text cleaning (lowercasing, contraction expansion, removal of HTML, URLs, emails, numbers and special characters)
-- Tokenization
-- Stopword removal (negations such as *not*, *no*, *never* are kept because they change sentiment)
-- Stemming and lemmatization
-- Bag of Words (BoW)
-- TF-IDF
-- Topic modeling with LDA
+## &#x1F4C2; Dataset Information
 
-## Machine Learning Models
+**Dataset:** Amazon Fine Food Reviews
 
-- Logistic Regression
-- Multinomial Naive Bayes
-- Linear SVM
-- Random Forest
+**Source:** Kaggle
 
-Logistic Regression, Linear SVM and Multinomial Naive Bayes were also hyperparameter-tuned (saved as `*_best.pkl`), and the overall winner is saved as `best_sentiment_model.pkl`.
+**File:** `Reviews.csv`
 
-## Model Evaluation
+The dataset contains customer reviews and ratings for food products purchased on Amazon.
 
-- Accuracy, Precision, Recall, F1-Score
-- Confusion matrices
-- Cross-validation
-- Hyperparameter tuning
-- Error analysis (incorrect predictions and class-wise errors)
-- Statistical analysis
+The raw dataset is not included in this repository because of its large size.
 
-## Project Structure
+Download the dataset from Kaggle and place it inside:
 
+```text
+data/
+└── raw/
+    └── Reviews.csv
 ```
+
+---
+
+## &#x1F6E0;&#xFE0F; Technologies & Tools
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Manipulation | NumPy, Pandas |
+| Data Analysis | Pandas, Statistical Analysis |
+| Data Visualization | Matplotlib, Seaborn |
+| Natural Language Processing | NLTK |
+| Feature Extraction | CountVectorizer, TF-IDF |
+| Machine Learning | Scikit-learn |
+| Classification Algorithms | Logistic Regression, Naive Bayes, Linear SVM, Random Forest |
+| Topic Modeling | Latent Dirichlet Allocation (LDA) |
+| Model Optimization | Cross-Validation, GridSearchCV |
+| Model Persistence | Joblib |
+| Deployment | Streamlit |
+| Version Control | Git, GitHub |
+
+---
+
+## &#x1F9E0; NLP Techniques Implemented
+
+The project applies several text-processing techniques:
+
+1. Lowercasing and text normalization.
+2. Contraction expansion.
+3. HTML tag removal.
+4. URL and email removal.
+5. Special character and noise removal.
+6. Tokenization.
+7. Stopword removal while preserving important negations.
+8. Stemming.
+9. Lemmatization.
+10. Bag of Words (BoW).
+11. Term Frequency-Inverse Document Frequency (TF-IDF).
+
+---
+
+## &#x1F916; Machine Learning Algorithms
+
+Four classification algorithms were implemented and evaluated.
+
+| Algorithm | Purpose |
+|---|---|
+| Logistic Regression | Sentiment classification |
+| Multinomial Naive Bayes | Probabilistic text classification |
+| Linear Support Vector Machine | High-dimensional text classification |
+| Random Forest | Ensemble classification |
+
+### &#x2699;&#xFE0F; Model Optimization
+
+- Cross-validation for model reliability.
+- Hyperparameter tuning for candidate models.
+- Performance comparison across algorithms.
+- Automated best-model selection.
+- Final model evaluation on the test dataset.
+
+---
+
+## &#x1F4CA; Model Evaluation
+
+The models are evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- Cross-Validation Scores
+- Classification Report
+
+### &#x1F50D; Additional Analysis
+
+- Error Analysis
+- Class-wise Prediction Errors
+- Statistical Analysis
+- Model Performance Comparison
+
+Detailed evaluation reports are stored in `outputs/reports/`.
+
+---
+
+## &#x1F4C8; Project Visualizations
+
+### &#x1F3C6; Model Performance Comparison
+
+![Model Performance Comparison](outputs/figures/model_performance_comparison.png)
+
+### &#x1F3AF; Final Confusion Matrix
+
+![Final Confusion Matrix](outputs/figures/final_confusion_matrix.png)
+
+---
+
+## &#x1F9E0; Topic Modeling
+
+Implemented **Latent Dirichlet Allocation (LDA)** to discover hidden topics and frequently occurring patterns in customer reviews.
+
+This helps identify:
+
+- Common customer concerns.
+- Product experiences.
+- Frequently discussed review themes.
+- Hidden patterns in customer feedback.
+
+---
+
+## &#x1F310; Interactive Streamlit Application
+
+The project includes an interactive web application for real-time sentiment prediction.
+
+### &#x2728; Application Features
+
+- &#x1F4DD; Enter customer reviews for instant predictions.
+- &#x1F916; Select different trained Machine Learning models.
+- &#x1F4CA; View sentiment confidence scores where supported.
+- &#x1F50D; Display preprocessed review text.
+- &#x2699;&#xFE0F; Automatically select the appropriate feature vectorizer.
+- &#x1F3AF; Classify reviews into Positive, Neutral, and Negative categories.
+
+### &#x25B6;&#xFE0F; Run the Application
+
+```bash
+streamlit run app.py
+```
+
+Open the application in your browser:
+
+```text
+http://localhost:8501
+```
+
+---
+
+## &#x1F4C1; Project Structure
+
+```text
 Customer_Review_Sentiment_Analysis/
 │
 ├── data/
 │   ├── raw/
 │   │   └── Reviews.csv
+│   │
 │   └── processed/
 │       ├── features/
 │       ├── reviews_cleaned.csv
@@ -81,16 +225,13 @@ Customer_Review_Sentiment_Analysis/
 │   ├── bow_vectorizer.pkl
 │   ├── topic_vectorizer.pkl
 │   ├── lda_topic_model.pkl
-│   ├── Logistic_Regression.pkl / Logistic_Regression_best.pkl
-│   ├── Linear_SVM.pkl / Linear_SVM_best.pkl
-│   ├── Multinomial_Naive_Bayes.pkl / Multinomial_Naive_Bayes_best.pkl
-│   └── Random_Forest.pkl
+│   └── trained_model_files/
 │
 ├── notebooks/
 │
 ├── outputs/
-│   ├── figures/        # EDA charts, confusion matrices, comparison plots
-│   └── reports/        # text and CSV reports for every stage
+│   ├── figures/
+│   └── reports/
 │
 ├── src/
 │   ├── data_loading.py
@@ -115,90 +256,114 @@ Customer_Review_Sentiment_Analysis/
 └── README.md
 ```
 
-## Pipeline
+---
 
-Run the scripts from the project root in this order:
+## &#x2699;&#xFE0F; Installation & Setup
 
-| Step | Script | Purpose |
-|------|--------|---------|
-| 1 | `src/data_loading.py` | Load the raw reviews and inspect the dataset |
-| 2 | `src/data_cleaning.py` | Clean the data and save `reviews_cleaned.csv` |
-| 3 | `src/eda.py` | Exploratory analysis and charts |
-| 4 | `src/text_preprocessing.py` | Clean, tokenize, stem and lemmatize text |
-| 5 | `src/feature_extraction.py` | Build BoW and TF-IDF features and save vectorizers |
-| 6 | `src/model_training.py` | Train the classifiers |
-| 7 | `src/model_evaluation.py` | Evaluate each model |
-| 8 | `src/model_comparison.py` | Compare model performance |
-| 9 | `src/cross_validation.py` | Cross-validate the models |
-| 10 | `src/hyperparameter_tuning.py` | Tune the best candidates |
-| 11 | `src/best_model_selection.py` | Select and save the best model |
-| 12 | `src/final_model_evaluation.py` | Final evaluation on the test set |
-| 13 | `src/error_analysis.py` | Study misclassified reviews |
-| 14 | `src/statistical_analysis.py` | Statistical tests and summaries |
-| 15 | `src/topic_modeling.py` | Discover topics with LDA |
+### 1. &#x1F4E5; Clone the Repository
 
-Example:
-
-```
-python src/text_preprocessing.py
+```bash
+git clone https://github.com/JyotiAnalytics/Customer_Review_Sentiment_Analysis.git
 ```
 
-## Installation
+### 2. &#x1F4C2; Navigate to Project Directory
 
-Clone the repository:
-
-```
-git clone https://github.com/your-username/Customer_Review_Sentiment_Analysis.git
+```bash
 cd Customer_Review_Sentiment_Analysis
 ```
 
-Install the dependencies:
+### 3. &#x1F4E6; Install Dependencies
 
-```
+```bash
 pip install -r requirements.txt
 ```
 
-## Run the App
+### 4. &#x1F4C4; Download Dataset
 
+Download Amazon Fine Food Reviews from Kaggle and place `Reviews.csv` inside `data/raw/`.
+
+### 5. &#x1F680; Execute the Project Pipeline
+
+Run the scripts from the project root in the following order:
+
+| Step | Script | Description |
+|---|---|---|
+| 1 | `data_loading.py` | Load and inspect dataset |
+| 2 | `data_cleaning.py` | Clean raw data |
+| 3 | `eda.py` | Exploratory Data Analysis |
+| 4 | `text_preprocessing.py` | NLP text preprocessing |
+| 5 | `feature_extraction.py` | BoW and TF-IDF extraction |
+| 6 | `model_training.py` | Train ML models |
+| 7 | `model_evaluation.py` | Evaluate models |
+| 8 | `model_comparison.py` | Compare models |
+| 9 | `cross_validation.py` | Cross-validation |
+| 10 | `hyperparameter_tuning.py` | Optimize models |
+| 11 | `best_model_selection.py` | Select best model |
+| 12 | `final_model_evaluation.py` | Final evaluation |
+| 13 | `error_analysis.py` | Analyze incorrect predictions |
+| 14 | `statistical_analysis.py` | Statistical analysis |
+| 15 | `topic_modeling.py` | LDA Topic Modeling |
+
+Example:
+
+```bash
+python src/data_loading.py
 ```
-streamlit run app.py
+
+---
+
+## &#x1F4DD; Generated Reports
+
+The project generates reports and visualizations automatically.
+
+| File | Description |
+|---|---|
+| `final_model_metrics.csv` | Final model evaluation |
+| `model_comparison_results.csv` | Model comparison |
+| `cross_validation_results.csv` | Cross-validation results |
+| `hyperparameter_tuning_results.csv` | Hyperparameter tuning |
+| `topic_keywords.csv` | Extracted LDA topic keywords |
+
+Location:
+
+```text
+outputs/reports/
 ```
 
-The app opens in your browser at `http://localhost:8501`.
+---
 
-### App Features
+## &#x1F680; Future Improvements
 
-- Enter any customer review and get an instant sentiment prediction.
-- Choose between the saved models from a dropdown.
-- See confidence scores for each sentiment class (for models that support probabilities).
-- View the processed text that was sent to the model.
-- The app automatically picks the vectorizer that matches the selected model.
+- &#x1F525; Implement advanced Transformer models such as BERT.
+- &#x2601;&#xFE0F; Deploy the application using Streamlit Community Cloud.
+- &#x1F4C2; Add batch sentiment prediction using CSV uploads.
+- &#x1F4CA; Develop an interactive customer feedback dashboard.
+- &#x1F3AF; Improve model performance through advanced NLP techniques.
 
-## Results
+---
 
-Detailed results are saved in `outputs/`:
+## &#x1F468;&#x200D;&#x1F4BB; Author
 
-- `outputs/reports/final_model_metrics.csv` – final metrics of the best model
-- `outputs/reports/model_comparison_results.csv` – comparison of all models
-- `outputs/reports/cross_validation_results.csv` – cross-validation scores
-- `outputs/reports/hyperparameter_tuning_results.csv` – tuning results
-- `outputs/reports/topic_keywords.csv` – keywords for each LDA topic
+<h3>Jyoti Ranjan Bhanja</h3>
 
-![Model Performance Comparison](outputs/figures/model_performance_comparison.png)
+**Aspiring Data Scientist | Python | SQL | Machine Learning | NLP | Data Analytics**
 
-![Final Confusion Matrix](outputs/figures/final_confusion_matrix.png)
+&#x1F517; **GitHub:** [JyotiAnalytics](https://github.com/JyotiAnalytics)
 
-## Future Improvements
+&#x1F4BB; **Project Repository:** [Customer Review Sentiment Analysis](https://github.com/JyotiAnalytics/Customer_Review_Sentiment_Analysis)
 
-- Fine-tune a transformer model such as BERT for higher accuracy.
-- Deploy the app on Streamlit Community Cloud.
-- Add batch prediction from an uploaded CSV file.
+---
 
-## Author
+## &#x1F4DC; License
 
-**Jyoti Ranjan Bhanja**
+This project is licensed under the **MIT License**.
 
+---
 
-## License
-
-This project is licensed under the MIT License.
+<p align="center">
+  <b>&#x2B50; If you find this project interesting, consider giving it a star!</b>
+  <br><br>
+  <b>&#x1F680; Built with Python, NLP & Machine Learning.</b>
+  <br><br>
+  Transforming Customer Feedback into Meaningful Insights!
+</p>
