@@ -1,0 +1,21 @@
+ERROR ANALYSIS REPORT
+==================================================
+
+Total Predictions: 113691
+Correct Predictions: 100957
+Incorrect Predictions: 12734
+Accuracy: 0.8880
+
+CLASS-WISE ERROR ANALYSIS
+                  count    sum      mean  Error_Count  Accuracy_Percent
+Actual_Sentiment                                                       
+Negative          16407  12402  0.755897         4005         75.589687
+Neutral            8528   2862  0.335600         5666         33.560038
+Positive          88756  85693  0.965490         3063         96.548966
+
+ERROR DISTRIBUTION
+Predicted_Sentiment  Negative  Neutral  Positive
+Actual_Sentiment                                
+Negative                    0     1008      2997
+Neutral                  1890        0      3776
+Positive                 1793     1270         0

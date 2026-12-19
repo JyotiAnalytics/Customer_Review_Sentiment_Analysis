@@ -1,0 +1,12 @@
+FINAL MODEL CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+    Negative       0.77      0.76      0.76     16407
+     Neutral       0.56      0.34      0.42      8528
+    Positive       0.93      0.97      0.95     88756
+
+    accuracy                           0.89    113691
+   macro avg       0.75      0.69      0.71    113691
+weighted avg       0.88      0.89      0.88    113691

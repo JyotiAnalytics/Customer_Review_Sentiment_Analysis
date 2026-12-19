@@ -1,0 +1,8 @@
+ADVANCED NLP PREPROCESSING REPORT
+============================================================
+Original Shape: (568454, 20)
+Processed Text Count: 568454
+Average Word Count: 40.758404373968695
+
+Sample Cleaned Text:
+bought several vitality canned dog food product found good quality product look like stew processed meat smell better labrador finicky appreciates product better

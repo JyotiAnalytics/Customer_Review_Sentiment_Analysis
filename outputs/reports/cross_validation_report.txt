@@ -1,0 +1,14 @@
+CROSS VALIDATION REPORT
+============================================================
+
+Cross Validation: Stratified K-Fold
+Number of Folds: 5
+
+                  Model  Mean Accuracy  Mean Precision  Mean Recall  Mean F1 Score  F1 Standard Deviation
+    Logistic Regression       0.886378        0.874974     0.886378       0.878664               0.000332
+             Linear SVM       0.886587        0.872594     0.886587       0.873527               0.000438
+Multinomial Naive Bayes       0.842361        0.821800     0.842361       0.803867               0.000382
+
+CONCLUSION
+Best Model: Logistic Regression
+Best Mean F1 Score: 0.8787

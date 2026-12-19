@@ -1,0 +1,43 @@
+CUSTOMER REVIEW EDA REPORT
+============================================================
+Dataset Shape: (568454, 14)
+
+Sentiment Distribution:
+Sentiment
+Positive    443777
+Negative     82037
+Neutral      42640
+Name: count, dtype: int64
+
+Rating Distribution:
+Score
+5    363122
+4     80655
+1     52268
+3     42640
+2     29769
+Name: count, dtype: int64
+
+Review Length Statistics:
+count    568454.000000
+mean        436.222083
+std         445.339741
+min          12.000000
+25%         179.000000
+50%         302.000000
+75%         527.000000
+max       21409.000000
+Name: Review_Length, dtype: float64
+
+Correlation:
+                              Id  HelpfulnessNumerator  HelpfulnessDenominator     Score      Time  Review_Length  Word_Count  Summary_Length
+Id                      1.000000              0.001227                0.000770  0.010706  0.007912      -0.012615   -0.012833       -0.006147
+HelpfulnessNumerator    0.001227              1.000000                0.974689 -0.032590 -0.154818       0.170834    0.169328        0.058076
+HelpfulnessDenominator  0.000770              0.974689                1.000000 -0.097986 -0.173289       0.175505    0.173198        0.061790
+Score                   0.010706             -0.032590               -0.097986  1.000000 -0.062760      -0.077334   -0.077017       -0.065031
+Time                    0.007912             -0.154818               -0.173289 -0.062760  1.000000       0.025919    0.030746       -0.008670
+Review_Length          -0.012615              0.170834                0.175505 -0.077334  0.025919       1.000000    0.995469        0.306910
+Word_Count             -0.012833              0.169328                0.173198 -0.077017  0.030746       0.995469    1.000000        0.303082
+Summary_Length         -0.006147              0.058076                0.061790 -0.065031 -0.008670       0.306910    0.303082        1.000000
+
+Total Outliers: 38864

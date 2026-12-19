@@ -1,0 +1,10 @@
+FINAL MODEL EVALUATION SUMMARY
+============================================================
+
+Model: LogisticRegression
+Test Samples: 113691
+Accuracy: 0.8880
+Precision: 0.8765
+Recall: 0.8880
+F1 Score: 0.8799
+Prediction Time: 0.0517 seconds

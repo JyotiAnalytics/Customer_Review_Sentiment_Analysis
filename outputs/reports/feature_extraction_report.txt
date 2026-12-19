@@ -1,0 +1,19 @@
+FEATURE EXTRACTION REPORT
+============================================================
+
+Original Dataset Shape: (568453, 18)
+Training Samples: 454762
+Testing Samples: 113691
+
+BAG OF WORDS
+----------------------------------------
+Training Shape: (454762, 10000)
+Testing Shape: (113691, 10000)
+Vocabulary Size: 10000
+
+TF-IDF
+----------------------------------------
+Training Shape: (454762, 10000)
+Testing Shape: (113691, 10000)
+Vocabulary Size: 10000
+Sparsity: 99.61%

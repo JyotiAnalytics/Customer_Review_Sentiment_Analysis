@@ -1,0 +1,26 @@
+CUSTOMER REVIEW TOPIC MODELING REPORT
+==================================================
+
+Original Dataset Rows: 568453
+Sample Size: 30000
+Algorithm: Latent Dirichlet Allocation
+Number of Topics: 8
+
+TOPIC KEYWORDS
+--------------------------------------------------
+
+Topic 1: coffee, cup, not, flavor, like, taste, good, one, great, strong
+
+Topic 2: not, like, taste, chocolate, flavor, good, great, love, snack, bar
+
+Topic 3: not, product, box, one, would, amazon, order, good, bag, time
+
+Topic 4: dog, treat, not, love, one, get, day, product, food, time
+
+Topic 5: not, make, great, use, taste, sauce, like, product, good, oil
+
+Topic 6: tea, not, taste, drink, like, flavor, water, sugar, good, one
+
+Topic 7: store, amazon, salt, price, find, not, product, local, grocery, good
+
+Topic 8: food, cat, not, like, eat, one, ingredient, chicken, brand, no

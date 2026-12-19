@@ -1,0 +1,12 @@
+Linear_SVM CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+    Negative       0.77      0.76      0.76     16407
+     Neutral       0.63      0.23      0.34      8528
+    Positive       0.92      0.97      0.94     88756
+
+    accuracy                           0.89    113691
+   macro avg       0.77      0.66      0.68    113691
+weighted avg       0.87      0.89      0.87    113691

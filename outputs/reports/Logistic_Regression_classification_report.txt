@@ -1,0 +1,12 @@
+Logistic_Regression CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+    Negative       0.78      0.74      0.76     16407
+     Neutral       0.57      0.27      0.36      8528
+    Positive       0.92      0.97      0.94     88756
+
+    accuracy                           0.89    113691
+   macro avg       0.76      0.66      0.69    113691
+weighted avg       0.87      0.89      0.87    113691

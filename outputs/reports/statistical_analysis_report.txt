@@ -1,0 +1,12 @@
+ADVANCED STATISTICAL ANALYSIS REPORT
+============================================================
+Mean: 4.183198640523243
+Median: 5.0
+Mode: [5]
+Variance: 1.7172425751573297
+Standard Deviation: 1.3104360248243063
+Skewness: -1.4609813371373188
+Kurtosis: 0.7511213329703224
+95% CI: (4.1797920716331625, 4.186605209413324)
+T-Test P Value: 4.225372111069731e-252
+ANOVA P Value: 0.0

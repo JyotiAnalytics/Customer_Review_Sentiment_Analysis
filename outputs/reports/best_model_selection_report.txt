@@ -1,0 +1,7 @@
+BEST MODEL SELECTION REPORT
+============================================================
+
+Selected Model: Logistic Regression
+Cross Validation F1 Score: 0.8787
+
+Saved Model: best_sentiment_model.pkl

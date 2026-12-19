@@ -1,0 +1,63 @@
+MODEL COMPARISON REPORT
+============================================================
+
+                  Model  Accuracy  Precision   Recall  F1 Score  Prediction Time (Seconds)
+    Logistic Regression  0.887995   0.876529 0.887995  0.879885                   0.054054
+             Linear SVM  0.888039   0.874866 0.888039  0.874803                   0.072523
+Multinomial Naive Bayes  0.841694   0.819928 0.841694  0.803307                   0.071863
+
+BEST MODEL:
+Logistic Regression
+
+CLASSIFICATION REPORTS
+
+MODEL: Logistic Regression
+==================================================
+              precision    recall  f1-score   support
+
+    Negative       0.77      0.76      0.76     16407
+     Neutral       0.56      0.34      0.42      8528
+    Positive       0.93      0.97      0.95     88756
+
+    accuracy                           0.89    113691
+   macro avg       0.75      0.69      0.71    113691
+weighted avg       0.88      0.89      0.88    113691
+
+Confusion Matrix:
+[[12402  1008  2997]
+ [ 1890  2862  3776]
+ [ 1793  1270 85693]]
+
+MODEL: Multinomial Naive Bayes
+==================================================
+              precision    recall  f1-score   support
+
+    Negative       0.81      0.45      0.58     16407
+     Neutral       0.56      0.05      0.10      8528
+    Positive       0.85      0.99      0.91     88756
+
+    accuracy                           0.84    113691
+   macro avg       0.74      0.50      0.53    113691
+weighted avg       0.82      0.84      0.80    113691
+
+Confusion Matrix:
+[[ 7414   207  8786]
+ [  958   446  7124]
+ [  781   142 87833]]
+
+MODEL: Linear SVM
+==================================================
+              precision    recall  f1-score   support
+
+    Negative       0.77      0.76      0.76     16407
+     Neutral       0.63      0.25      0.36      8528
+    Positive       0.92      0.97      0.94     88756
+
+    accuracy                           0.89    113691
+   macro avg       0.77      0.66      0.69    113691
+weighted avg       0.87      0.89      0.87    113691
+
+Confusion Matrix:
+[[12508   588  3311]
+ [ 2039  2146  4343]
+ [ 1767   681 86308]]

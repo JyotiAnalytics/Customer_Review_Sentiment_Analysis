@@ -1,0 +1,29 @@
+CUSTOMER REVIEW DATA CLEANING REPORT
+============================================================
+Original Shape: (568454, 10)
+Final Shape: (568454, 14)
+Duplicates Removed: 0
+
+Missing Values:
+Id                         0
+ProductId                  0
+UserId                     0
+ProfileName               26
+HelpfulnessNumerator       0
+HelpfulnessDenominator     0
+Score                      0
+Time                       0
+Summary                    0
+Text                       0
+Review_Length              0
+Word_Count                 0
+Summary_Length             0
+Sentiment                  0
+dtype: int64
+
+Sentiment Distribution:
+Sentiment
+Positive    443777
+Negative     82037
+Neutral      42640
+Name: count, dtype: int64

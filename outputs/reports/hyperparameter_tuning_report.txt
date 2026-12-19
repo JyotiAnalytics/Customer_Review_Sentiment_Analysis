@@ -1,0 +1,21 @@
+HYPERPARAMETER TUNING REPORT
+============================================================
+
+Model: Logistic_Regression
+Best Parameters: {'C': 100}
+Best CV F1 Score: 0.8778
+--------------------------------------------------
+Model: Linear_SVM
+Best Parameters: {'C': 100}
+Best CV F1 Score: 0.8735
+--------------------------------------------------
+Model: Multinomial_Naive_Bayes
+Best Parameters: {'alpha': 0.1}
+Best CV F1 Score: 0.8036
+--------------------------------------------------
+
+FINAL MODEL RANKING
+                  Model Best Parameters  Best CV F1 Score
+    Logistic_Regression      {'C': 100}          0.877797
+             Linear_SVM      {'C': 100}          0.873482
+Multinomial_Naive_Bayes  {'alpha': 0.1}          0.803639

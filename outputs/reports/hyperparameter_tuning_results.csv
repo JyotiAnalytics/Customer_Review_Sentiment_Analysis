@@ -1,0 +1,4 @@
+Model,Best Parameters,Best CV F1 Score
+Logistic_Regression,{'C': 100},0.8777967033382875
+Linear_SVM,{'C': 100},0.8734820512346619
+Multinomial_Naive_Bayes,{'alpha': 0.1},0.8036387493480941

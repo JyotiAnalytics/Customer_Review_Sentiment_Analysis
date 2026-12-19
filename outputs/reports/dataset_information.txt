@@ -1,0 +1,23 @@
+CUSTOMER REVIEW SENTIMENT ANALYSIS
+============================================================
+
+Dataset Shape: (568454, 10)
+
+Column Names:
+['Id', 'ProductId', 'UserId', 'ProfileName', 'HelpfulnessNumerator', 'HelpfulnessDenominator', 'Score', 'Time', 'Summary', 'Text']
+
+Missing Values:
+Id                         0
+ProductId                  0
+UserId                     0
+ProfileName               26
+HelpfulnessNumerator       0
+HelpfulnessDenominator     0
+Score                      0
+Time                       0
+Summary                   27
+Text                       0
+dtype: int64
+
+Duplicate Rows:
+0

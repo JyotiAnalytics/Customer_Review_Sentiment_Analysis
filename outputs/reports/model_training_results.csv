@@ -1,0 +1,5 @@
+Model,Training_Time_Seconds,Status
+Logistic_Regression,32.55,Success
+Multinomial_Naive_Bayes,2.21,Success
+Linear_SVM,31.53,Success
+Random_Forest,99.34,Success
